@@ -1,0 +1,5 @@
+{
+  "name": "图片换人",
+  "description": "An application that allows users to replace a person in one image with a person from another image and remove text overlays using generative AI.",
+  "requestFramePermissions": []
+}
